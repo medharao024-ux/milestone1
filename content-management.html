@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Content Management - Namma Kudla</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <nav class="main-nav">
+      <h1 class="brand">Content Management</h1>
+      <ul class="nav-links">
+        <li><a href="dashboard.html">Dashboard</a></li>
+        <li><a href="users.html">Users</a></li>
+        <li><a href="content-management.html" class="active">Content</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="content-main">
+    <h2>Manage Blog Posts</h2>
+
+    <form id="contentForm" class="content-form">
+      <input type="text" id="postTitle" placeholder="Post Title" required>
+      <textarea id="postContent" placeholder="Write your post..." required></textarea>
+      <select id="postCategory">
+        <option value="Beaches">Beaches</option>
+        <option value="Temples">Temples</option>
+        <option value="Nature">Nature</option>
+        <option value="Culture">Culture</option>
+      </select>
+      <button type="submit">Add Post</button>
+    </form>
+
+    <div id="postList" class="content-list">
+      <!-- new posts will be appended here -->
+    </div>
+  </main>
+
+  <footer>
+    <p>© 2025 Namma Kudla</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

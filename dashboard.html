@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Dashboard - Namma Kudla</title>
+  <link rel="stylesheet" href="styles.css" />
+  <!-- Chart.js for visualizations -->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+  <header>
+    <nav class="main-nav">
+      <h1 class="brand">Admin Dashboard</h1>
+      <ul class="nav-links">
+        <li><a href="dashboard.html" class="active">Dashboard</a></li>
+        <li><a href="users.html">User Management</a></li>
+        <li><a href="content-management.html">Content</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="dashboard-main">
+    <h2>Website Statistics</h2>
+
+    <div class="dashboard-cards">
+      <div class="card">
+        <h3>Total Visitors</h3>
+        <p id="visitorsCount">1,254</p>
+      </div>
+      <div class="card">
+        <h3>Total Blog Posts</h3>
+        <p id="postsCount">42</p>
+      </div>
+      <div class="card">
+        <h3>Active Guides</h3>
+        <p id="guidesCount">5</p>
+      </div>
+    </div>
+
+    <section class="chart-section">
+      <canvas id="activityChart" width="600" height="260"></canvas>
+    </section>
+
+    <section id="notifications">
+      <h3>Notifications</h3>
+      <ul id="notificationList">
+        <li>Welcome to the Admin Dashboard!</li>
+      </ul>
+
+      <form id="notificationForm" class="notice-form">
+        <input type="text" id="newNotification" placeholder="Add notification...">
+        <button type="submit">Add</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 Namma Kudla</p>
+  </footer>
+
+  <script src="script.js"></script>
+  <script>
+    // Chart setup (static sample data)
+    const ctx = document.getElementById('activityChart');
+    if (ctx) {
+      new Chart(ctx, {
+        type: 'bar',
+        data: {
+          labels: ['Jan','Feb','Mar','Apr','May','Jun'],
+          datasets: [{
+            label: 'User Activity',
+            data: [10,25,35,50,65,75],
+            borderWidth: 1
+          }]
+        },
+        options: {
+          scales: { y: { beginAtZero: true } }
+        }
+      });
+    }
+  </script>
+</body>
+</html>

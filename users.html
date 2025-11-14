@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Users - Namma Kudla</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <nav class="main-nav">
+      <h1 class="brand">User Management</h1>
+      <ul class="nav-links">
+        <li><a href="dashboard.html">Dashboard</a></li>
+        <li><a href="users.html" class="active">Users</a></li>
+        <li><a href="content-management.html">Content</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="users-main">
+    <h2>Manage Users</h2>
+
+    <table class="user-table">
+      <thead>
+        <tr>
+          <th>Name</th>
+          <th>Role</th>
+          <th>Email</th>
+          <th>Actions</th>
+        </tr>
+      </thead>
+      <tbody id="userTableBody">
+        <tr>
+          <td>Arun Shetty</td>
+          <td>Guide</td>
+          <td>arun@namma.com</td>
+          <td><button class="edit">Edit</button> <button class="delete">Delete</button></td>
+        </tr>
+        <tr>
+          <td>Divya Rao</td>
+          <td>Blogger</td>
+          <td>divya@namma.com</td>
+          <td><button class="edit">Edit</button> <button class="delete">Delete</button></td>
+        </tr>
+      </tbody>
+    </table>
+  </main>
+
+  <footer>
+    <p>© 2025 Namma Kudla</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

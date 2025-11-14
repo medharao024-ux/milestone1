@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Stories - Namma Kudla</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <nav class="main-nav">
+      <h1 class="brand">Namma Kudla</h1>
+      <ul class="nav-links">
+        <li><a href="kudla.html">Home</a></li>
+        <li><a href="stories.html" class="active">Stories</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="stories-main">
+    <h2>Share Your Kudla Story</h2>
+
+    <form id="storyForm" class="story-form">
+      <input type="text" id="storyTitle" placeholder="Story title" required>
+      <textarea id="storyContent" placeholder="Share your travel experience..." required></textarea>
+      <button type="submit">Post Story</button>
+    </form>
+
+    <section id="storyList">
+      <h3>Recent Travel Stories</h3>
+      <!-- JS will append stories here -->
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 Namma Kudla</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
